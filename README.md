@@ -1,3 +1,5 @@
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201) [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/tylauj37/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201) [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/tylauj37/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
 # tiny-checkers — checkers engine in 4 KB of Python
 
 Bitboard alpha-beta engine (English draughts): transposition table,
